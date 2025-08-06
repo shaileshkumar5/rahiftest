@@ -1,0 +1,7 @@
+G:\gitlab1\bin\Release\net9.0\publish\gitlab1.exe
+G:\gitlab1\bin\Release\net9.0\publish\appsettings.Development.json
+G:\gitlab1\bin\Release\net9.0\publish\appsettings.json
+G:\gitlab1\bin\Release\net9.0\publish\gitlab1.dll
+G:\gitlab1\bin\Release\net9.0\publish\gitlab1.deps.json
+G:\gitlab1\bin\Release\net9.0\publish\gitlab1.runtimeconfig.json
+G:\gitlab1\bin\Release\net9.0\publish\gitlab1.pdb
